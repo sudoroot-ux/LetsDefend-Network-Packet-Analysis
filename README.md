@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Legacy source repository.** The maintained report now lives in the consolidated [LetsDefend portfolio — Network Packet Analysis](https://github.com/sudoroot-ux/LetsDefend/tree/main/labs/network-security/network-packet-analysis). Original files and Git history are retained here for provenance.
+
 # Network Packet Analysis
 
 > **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/network-forensics/network-packet-analysis). This repository preserves the original illustrated report and its history.
